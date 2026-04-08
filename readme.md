@@ -1,79 +1,79 @@
-📄 Conversor PDF para BMP
+📄 Conversor PDF para BMP<br>
 
 Sistema desenvolvido para conversão de arquivos PDF em imagens BMP, com foco em uso interno hospitalar, garantindo compatibilidade com sistemas que suportam exclusivamente o formato bitmap.
 
-🏥 Contexto
+🏥 Contexto<br>
 
 Muitos exames e laudos são gerados por sistemas externos e não pertencentes ao ambiente institucional. Esses arquivos, geralmente em PDF, não podem ser importados diretamente no sistema principal da unidade.
 
 Este projeto resolve esse problema de forma simples, segura e eficiente.
 
-🔒 Segurança
+🔒 Segurança<br>
 
-Diferente de conversores online, este sistema:
+<br>Diferente de conversores online, este sistema:<br>
 
-✅ Funciona 100% offline
-✅ Não envia dados para a internet
-✅ Protege informações sensíveis de pacientes
-✅ Está alinhado com a Lei Geral de Proteção de Dados
-⚙️ Funcionalidades
-📄 Conversão de PDF para BMP
-📂 Suporte a múltiplos arquivos
-🖥️ Interface gráfica amigável
-🚀 Execução via .exe (sem necessidade de instalar Python)
-📁 Abertura automática da pasta de saída
-🏷️ Manutenção do nome original dos arquivos
-🛠️ Tecnologias Utilizadas
-Python
-Tkinter
-pdf2image
-Pillow
-Poppler
-PyInstaller
-📦 Como Usar
-🔹 Versão Executável (.exe)
-Baixe o arquivo ConversorBMP.exe
-Execute normalmente
-Clique em Selecionar PDF
-Escolha um ou mais arquivos
-Aguarde a conversão
+✅ Funciona 100% offline<br>
+✅ Não envia dados para a internet<br>
+✅ Protege informações sensíveis de pacientes<br>
+✅ Está alinhado com a Lei Geral de Proteção de Dados<br>
+⚙️ Funcionalidades<br>
+📄 Conversão de PDF para BMP<br>
+📂 Suporte a múltiplos arquivos<br>
+🖥️ Interface gráfica amigável<br>
+🚀 Execução via .exe (sem necessidade de instalar Python)<br>
+📁 Abertura automática da pasta de saída<br>
+🏷️ Manutenção do nome original dos arquivos<br>
+🛠️ Tecnologias Utilizadas<br>
+Python<br>
+Tkinter<br>
+pdf2image<br>
+Pillow<br>
+Poppler<br>
+PyInstaller<br>
+📦 Como Usar<br>
+🔹 Versão Executável (.exe)<br>
+Baixe o arquivo ConversorBMP.exe<br>
+Execute normalmente<br>
+Clique em Selecionar PDF<br>
+Escolha um ou mais arquivos<br>
+Aguarde a conversão<br>
 
-📁 Os arquivos serão salvos em:
-mesma pasta do PDF → /saida_bmp
-🔹 Rodando via código (desenvolvedor)
-pip install -r requirements.txt
-python src/main.py
-📁 Estrutura do Projeto
-conversor/
- ├── src/
- │    ├── main.py
- │    ├── ui.py
- │    ├── converter.py
- │    ├── assets/
- │    └── poppler/
- ├── dist/
- ├── build/
- └── README.md
-🚀 Gerando o Executável
-pyinstaller --onefile --windowed --name ConversorBMP \
---icon=src/assets/icone.ico \
---add-data "src/assets;assets" \
---add-data "src/poppler;poppler" \
-src/main.py
-📊 Benefícios
-✔️ Segurança no tratamento de dados
-✔️ Independência de ferramentas externas
-✔️ Padronização de arquivos
-✔️ Backup interno de exames
-🧠 Considerações
+📁 Os arquivos serão salvos em:<br>
+mesma pasta do PDF → /saida_bmp<br>
+🔹 Rodando via código (desenvolvedor)<br>
+pip install -r requirements.txt<br>
+python src/main.py<br>
+📁 Estrutura do Projeto<br>
+conversor/<br>
+ ├── src/<br>
+ │    ├── main.py<br>
+ │    ├── ui.py<br>
+ │    ├── converter.py<br>
+ │    ├── assets/<br>
+ │    └── poppler/<br>
+ ├── dist/<br>
+ ├── build/<br>
+ └── README.md<br>
+🚀 Gerando o Executável<br>
+pyinstaller --onefile --windowed --name ConversorBMP \<br>
+--icon=src/assets/icone.ico \<br>
+--add-data "src/assets;assets" \<br>
+--add-data "src/poppler;poppler" \<br>
+src/main.py<br>
+📊 Benefícios<br>
+✔️ Segurança no tratamento de dados<br>
+✔️ Independência de ferramentas externas<br>
+✔️ Padronização de arquivos<br>
+✔️ Backup interno de exames<br>
+🧠 Considerações<br>
 
 Este projeto foi desenvolvido para atender uma necessidade real da unidade, proporcionando maior controle sobre os dados e melhorando o fluxo operacional.
 
-👨‍💻 Autor
-João Victor Silva
-Técnico em Informática
-Tecnologia da Informação - HRPT
+👨‍💻 Autor<br>
+João Victor Silva<br>
+Técnico em Informática<br>
+Tecnologia da Informação - HRPT<br>
 
-📌 Licença
+📌 Licença<br>
 
-Uso interno institucional.
+Uso interno institucional.<br>
